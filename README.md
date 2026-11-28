@@ -1,4 +1,4 @@
-# tryslicemedia-com
+# Slice
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-tryslicemedia-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tryslicemedia.com/
+Slice provides a suite of tools for podcasters, creators, and coaches, enabling them to transform long audio or video content into short, captioned clips, generate transcripts, create cover art, and automate various post‑production tasks. Their platform offers free utilities, premium services, and data insights, aiming to streamline the workflow for solo creators and small teams.
+
+**Areas:** Podcasting · Media Tools · Content Creation · SaaS · Free Tools
+
+## Slice on APIs.io
+
+Everything profiled for Slice is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tryslicemedia-com/](https://apis.io/providers/tryslicemedia-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [Slice Account API](https://apis.io/apis/tryslicemedia-com/tryslicemedia-com-account-api/) — The Account API from Slice — 1 operation(s) for account.
+- [Slice Clips API](https://apis.io/apis/tryslicemedia-com/tryslicemedia-com-clips-api/) — The Clips API from Slice — 6 operation(s) for clips.
+- [Slice Episodes API](https://apis.io/apis/tryslicemedia-com/tryslicemedia-com-episodes-api/) — The Episodes API from Slice — 3 operation(s) for episodes.
+- [Slice Jobs API](https://apis.io/apis/tryslicemedia-com/tryslicemedia-com-jobs-api/) — The Jobs API from Slice — 1 operation(s) for jobs.
+- [Slice Tools API](https://apis.io/apis/tryslicemedia-com/tryslicemedia-com-tools-api/) — The Tools API from Slice — 18 operation(s) for tools.
+- [Slice Transcripts API](https://apis.io/apis/tryslicemedia-com/tryslicemedia-com-transcripts-api/) — The Transcripts API from Slice — 2 operation(s) for transcripts.
+- [Slice Webhooks API](https://apis.io/apis/tryslicemedia-com/tryslicemedia-com-webhooks-api/) — The Webhooks API from Slice — 3 operation(s) for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Tryslicemedia Com Webhooks](https://apis.io/asyncapis/tryslicemedia-com/tryslicemedia-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Slice Agentic Access](https://apis.io/agentic-access/tryslicemedia-com/tryslicemedia-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [EpisodeCreated](https://apis.io/schemas/tryslicemedia-com/tryslicemedia-com-episode-created/)
+- [FoundClip](https://apis.io/schemas/tryslicemedia-com/tryslicemedia-com-found-clip/)
+- [Job](https://apis.io/schemas/tryslicemedia-com/tryslicemedia-com-job/)
+- [MakeClips](https://apis.io/schemas/tryslicemedia-com/tryslicemedia-com-make-clips/)
+- [Me](https://apis.io/schemas/tryslicemedia-com/tryslicemedia-com-me/)
+- [Transcript](https://apis.io/schemas/tryslicemedia-com/tryslicemedia-com-transcript/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tryslicemedia Com Context](https://apis.io/jsonld/tryslicemedia-com/tryslicemedia-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Slice API Rules](https://apis.io/rules/tryslicemedia-com/tryslicemedia-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Slice Authentication](https://apis.io/security/tryslicemedia-com/tryslicemedia-com-authentication/)
+- [Slice Domain Security](https://apis.io/security/tryslicemedia-com/tryslicemedia-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Slice Plans Pricing](https://apis.io/plans/tryslicemedia-com/tryslicemedia-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tryslicemedia.com/)
+- [Documentation](https://tryslicemedia.com/shorts/guides)
+- [API reference](https://tryslicemedia.com/developers)
+- [Pricing](https://tryslicemedia.com/pricing)
+- [Support](https://tryslicemedia.com/support)
+- [Blog](https://tryslicemedia.com/blog)
+- [Terms of service](https://tryslicemedia.com/terms)
+- [Privacy policy](https://tryslicemedia.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 55.8** — strong · rubric 0.27.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 66.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 42.1 |
+| Access clarity | 60.0 |
+
+**Agent readiness 61.4** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tryslicemedia-com/](https://apis.io/providers/tryslicemedia-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Slice: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tryslicemedia-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
